@@ -1,5 +1,7 @@
 # metaltura/spring-angular
 
+> **Dépôt archivé.** La bibliothèque metaltura tient maintenant dans un seul dépôt, [`metaltura/library`](https://github.com/metaltura/library), à partir de son étiquette [`v3.0.0`](https://github.com/metaltura/library/tree/v3.0.0) (PLAT-1780). Ce dépôt reste lisible à ses étiquettes `v1.0.0` à `v2.1.0`.
+
 La pile Spring Boot + Angular : les patrons qui écrivent, depuis un modèle de domaine, une application avec un serveur Spring et une interface Angular, puis son code. Un modèle qui branche ces patrons sur un domaine obtient un projet Maven et un projet Angular qui se lancent comme des projets ordinaires de leur pile.
 
 ## Ce qu'il contient
